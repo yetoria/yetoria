@@ -91,17 +91,14 @@
       </a>
     </td>
     <td align="center" width="96">
+      <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
+      </a>
+    </td>
+    <td align="center" width="96">
       <a href="https://ollama.com/" target="_blank" rel="noreferrer">
         <img src="https://ollama.com/public/ollama.png" alt="ollama" width="40" height="40"/>
       </a>
     </td>
-    <td align="center" width="96"></td>
   </tr>
 </table>
-
-<br/>
-
-<h3 align="left">interests</h3>
-<p align="left">
-  web design -  ai interfaces -  local models -  automation -  minimalist digital experiences
-</p>
