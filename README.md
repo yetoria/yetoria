@@ -11,7 +11,7 @@
   web and mobile developer with a growing interest in ai, local llms, automation, and aesthetic frontend work.
 </p>
 <p align="left">
-  focused on simple products, calm design, and practical tools that feel fast, clean, and intentional.
+  focused on simple products, calm design, and practical tools that feel fast and clean.
 </p>
 
 <br/>
@@ -25,7 +25,6 @@
 
 <br/>
 
-<h3 align="left">connect with me</h3>
 <p align="left"></p>
 
 <br/>
